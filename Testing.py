@@ -1,2 +1,1 @@
-print ('Hello world')
-print ("Hello guy's")
+print ("12345")
